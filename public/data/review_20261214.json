@@ -1,0 +1,1949 @@
+{
+  "code": 0,
+  "data": {
+    "today_stocks_lhb": [
+      {
+        "code": "000555",
+        "name": "神州信息",
+        "pct_chg": 3.3058,
+        "net_buy": 299037276.81,
+        "buy_amount": 494091869.67,
+        "sell_amount": 195054592.86,
+        "tags": [
+          "机构"
+        ],
+        "reason": "日振幅值达到15%的前5只证券"
+      },
+      {
+        "code": "300258",
+        "name": "精锻科技",
+        "pct_chg": 20.0,
+        "net_buy": 172779258.3,
+        "buy_amount": 235062549.6,
+        "sell_amount": 62283291.3,
+        "tags": [
+          "机构"
+        ],
+        "reason": "日涨幅达到15%的前5只证券"
+      },
+      {
+        "code": "002086",
+        "name": "东方海洋",
+        "pct_chg": 10.0334,
+        "net_buy": 128136786.88,
+        "buy_amount": 423219686.4,
+        "sell_amount": 295082899.52,
+        "tags": [
+          "机构"
+        ],
+        "reason": "日涨幅偏离值达到7%的前5只证券 · 日换手率达到20%的前5只证券"
+      },
+      {
+        "code": "002467",
+        "name": "二六三",
+        "pct_chg": 10.076,
+        "net_buy": 124550904.84,
+        "buy_amount": 312377473.24,
+        "sell_amount": 187826568.4,
+        "tags": [
+          "机构"
+        ],
+        "reason": "日涨幅偏离值达到7%的前5只证券 · 日振幅值达到15%的前5只证券"
+      },
+      {
+        "code": "000721",
+        "name": "西安饮食",
+        "pct_chg": 9.9562,
+        "net_buy": 105552731.13,
+        "buy_amount": 227282623.13,
+        "sell_amount": 121729892.0,
+        "tags": [
+          "机构"
+        ],
+        "reason": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "301120",
+        "name": "新特电气",
+        "pct_chg": 19.9828,
+        "net_buy": 85688660.49,
+        "buy_amount": 140179293.67,
+        "sell_amount": 54490633.18,
+        "tags": [
+          "机构"
+        ],
+        "reason": "日涨幅达到15%的前5只证券"
+      },
+      {
+        "code": "000409",
+        "name": "云鼎科技",
+        "pct_chg": 9.9802,
+        "net_buy": 70267170.58,
+        "buy_amount": 230597893.01,
+        "sell_amount": 160330722.43,
+        "tags": [],
+        "reason": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "600467",
+        "name": "好当家",
+        "pct_chg": 1.5707,
+        "net_buy": 50290595.1,
+        "buy_amount": 210711815.33,
+        "sell_amount": 160421220.23,
+        "tags": [],
+        "reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券"
+      },
+      {
+        "code": "002642",
+        "name": "荣联科技",
+        "pct_chg": -2.8129,
+        "net_buy": 49987953.36,
+        "buy_amount": 507186364.03,
+        "sell_amount": 457198410.67,
+        "tags": [
+          "机构"
+        ],
+        "reason": "日换手率达到20%的前5只证券 · 日振幅值达到15%的前5只证券"
+      },
+      {
+        "code": "002685",
+        "name": "华东重机",
+        "pct_chg": 5.5385,
+        "net_buy": 49029454.84,
+        "buy_amount": 352714504.33,
+        "sell_amount": 303685049.49,
+        "tags": [],
+        "reason": "日换手率达到20%的前5只证券"
+      },
+      {
+        "code": "688311",
+        "name": "盟升电子",
+        "pct_chg": 17.3039,
+        "net_buy": 48878528.41,
+        "buy_amount": 87301709.98,
+        "sell_amount": 38423181.57,
+        "tags": [
+          "机构"
+        ],
+        "reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券"
+      },
+      {
+        "code": "000993",
+        "name": "闽东电力",
+        "pct_chg": 9.9665,
+        "net_buy": 47004951.68,
+        "buy_amount": 179135762.72,
+        "sell_amount": 132130811.04,
+        "tags": [
+          "机构"
+        ],
+        "reason": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "300977",
+        "name": "深圳瑞捷",
+        "pct_chg": 20.0229,
+        "net_buy": 42256181.66,
+        "buy_amount": 73757014.21,
+        "sell_amount": 31500832.55,
+        "tags": [
+          "机构"
+        ],
+        "reason": "日涨幅达到15%的前5只证券"
+      },
+      {
+        "code": "600223",
+        "name": "福瑞达",
+        "pct_chg": 10.0539,
+        "net_buy": 41906683.0,
+        "buy_amount": 55663247.0,
+        "sell_amount": 13756564.0,
+        "tags": [
+          "机构"
+        ],
+        "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券"
+      },
+      {
+        "code": "113712",
+        "name": "圣晖转债",
+        "pct_chg": 57.3,
+        "net_buy": 34491090.0,
+        "buy_amount": 44759130.0,
+        "sell_amount": 10268040.0,
+        "tags": [],
+        "reason": "向不特定对象发行的可转债上市首日交易公开信息"
+      },
+      {
+        "code": "600376",
+        "name": "首开股份",
+        "pct_chg": 10.084,
+        "net_buy": 27696051.06,
+        "buy_amount": 51339175.0,
+        "sell_amount": 23643123.94,
+        "tags": [],
+        "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券"
+      },
+      {
+        "code": "920309",
+        "name": "菊乐股份",
+        "pct_chg": -4.6461,
+        "net_buy": 10439994.68,
+        "buy_amount": 29593604.18,
+        "sell_amount": 19153609.5,
+        "tags": [
+          "机构"
+        ],
+        "reason": "当日换手率达到20%的前5只股票"
+      },
+      {
+        "code": "002855",
+        "name": "捷荣技术",
+        "pct_chg": -9.9923,
+        "net_buy": 9342075.8,
+        "buy_amount": 30680082.56,
+        "sell_amount": 21338006.76,
+        "tags": [
+          "机构"
+        ],
+        "reason": "日跌幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "920196",
+        "name": "南方乳业",
+        "pct_chg": -1.9573,
+        "net_buy": 7934565.62,
+        "buy_amount": 19731472.81,
+        "sell_amount": 11796907.19,
+        "tags": [
+          "机构"
+        ],
+        "reason": "当日换手率达到20%的前5只股票"
+      },
+      {
+        "code": "600749",
+        "name": "西藏旅游",
+        "pct_chg": -6.6079,
+        "net_buy": 5761295.01,
+        "buy_amount": 43115334.5,
+        "sell_amount": 37354039.49,
+        "tags": [],
+        "reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券"
+      },
+      {
+        "code": "002771",
+        "name": "真视通",
+        "pct_chg": 4.7559,
+        "net_buy": 5580727.37000001,
+        "buy_amount": 54609282.17,
+        "sell_amount": 49028554.8,
+        "tags": [],
+        "reason": "日换手率达到20%的前5只证券"
+      },
+      {
+        "code": "301172",
+        "name": "君逸数码",
+        "pct_chg": 15.1665,
+        "net_buy": 2618544.28999999,
+        "buy_amount": 86426091.1,
+        "sell_amount": 83807546.81,
+        "tags": [
+          "机构"
+        ],
+        "reason": "日涨幅达到15%的前5只证券"
+      },
+      {
+        "code": "600719",
+        "name": "大连热电",
+        "pct_chg": 10.0649,
+        "net_buy": 256284.0,
+        "buy_amount": 8200410.0,
+        "sell_amount": 7944126.0,
+        "tags": [
+          "机构"
+        ],
+        "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券"
+      },
+      {
+        "code": "603359",
+        "name": "*ST东珠",
+        "pct_chg": -9.0909,
+        "net_buy": 0.0,
+        "buy_amount": 68714600.0,
+        "sell_amount": 68714500.0,
+        "tags": [
+          "机构"
+        ],
+        "reason": "有价格涨跌幅限制的连续10个交易日内收盘价格跌幅偏离值累计达到-50%的证券"
+      },
+      {
+        "code": "688066",
+        "name": "*ST航图",
+        "pct_chg": -14.2857,
+        "net_buy": 0.0,
+        "buy_amount": 421982300.0,
+        "sell_amount": 421982400.0,
+        "tags": [
+          "机构"
+        ],
+        "reason": "有价格涨跌幅限制的连续10个交易日内收盘价格跌幅偏离值累计达到-50%的证券"
+      },
+      {
+        "code": "605011",
+        "name": "杭州热电",
+        "pct_chg": 10.0251,
+        "net_buy": -2189724.04,
+        "buy_amount": 61755977.96,
+        "sell_amount": 63945702.0,
+        "tags": [],
+        "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券"
+      },
+      {
+        "code": "600156",
+        "name": "华升股份",
+        "pct_chg": -10.0,
+        "net_buy": -7541469.36,
+        "buy_amount": 3919320.0,
+        "sell_amount": 11460789.36,
+        "tags": [],
+        "reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券"
+      },
+      {
+        "code": "605255",
+        "name": "天普股份",
+        "pct_chg": -10.0071,
+        "net_buy": -8149090.0,
+        "buy_amount": 2056360.0,
+        "sell_amount": 10205450.0,
+        "tags": [
+          "机构"
+        ],
+        "reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券"
+      },
+      {
+        "code": "600537",
+        "name": "*ST亿晶",
+        "pct_chg": -10.1124,
+        "net_buy": -8163579.0,
+        "buy_amount": 7690010.0,
+        "sell_amount": 15853589.0,
+        "tags": [],
+        "reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券"
+      },
+      {
+        "code": "301287",
+        "name": "康力源",
+        "pct_chg": 20.0,
+        "net_buy": -10565784.15,
+        "buy_amount": 97997790.35,
+        "sell_amount": 108563574.5,
+        "tags": [
+          "机构"
+        ],
+        "reason": "日换手率达到30%的前5只证券 · 日涨幅达到15%的前5只证券"
+      },
+      {
+        "code": "600726",
+        "name": "华电能源",
+        "pct_chg": 10.0478,
+        "net_buy": -11561168.15,
+        "buy_amount": 145136724.53,
+        "sell_amount": 156697892.68,
+        "tags": [
+          "机构"
+        ],
+        "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券"
+      },
+      {
+        "code": "002514",
+        "name": "*ST宝馨",
+        "pct_chg": -10.0962,
+        "net_buy": -12199399.0,
+        "buy_amount": 5379067.0,
+        "sell_amount": 17578466.0,
+        "tags": [],
+        "reason": "日跌幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "920222",
+        "name": "益坤电气",
+        "pct_chg": 17.7815,
+        "net_buy": -12737728.58,
+        "buy_amount": 26743793.96,
+        "sell_amount": 39481522.54,
+        "tags": [
+          "机构"
+        ],
+        "reason": "当日换手率达到20%的前5只股票 · 当日价格振幅达到30%的前5只股票"
+      },
+      {
+        "code": "603778",
+        "name": "ST国晟",
+        "pct_chg": -10.0817,
+        "net_buy": -13221100.63,
+        "buy_amount": 29055066.0,
+        "sell_amount": 42276166.63,
+        "tags": [],
+        "reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券"
+      },
+      {
+        "code": "603729",
+        "name": "ST龙韵",
+        "pct_chg": -10.0097,
+        "net_buy": -13622500.2,
+        "buy_amount": 15294080.0,
+        "sell_amount": 28916580.2,
+        "tags": [],
+        "reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券"
+      },
+      {
+        "code": "920113",
+        "name": "邦泽创科",
+        "pct_chg": -21.7155,
+        "net_buy": -15387415.43,
+        "buy_amount": 22087997.93,
+        "sell_amount": 37475413.36,
+        "tags": [],
+        "reason": "当日换手率达到20%的前5只股票 · 当日收盘价跌幅达到-20%的前5只股票"
+      },
+      {
+        "code": "600706",
+        "name": "曲江文旅",
+        "pct_chg": -7.0106,
+        "net_buy": -17482159.31,
+        "buy_amount": 33372142.0,
+        "sell_amount": 50854301.31,
+        "tags": [
+          "机构"
+        ],
+        "reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券"
+      },
+      {
+        "code": "600410",
+        "name": "华胜天成",
+        "pct_chg": -7.3402,
+        "net_buy": -19248088.54,
+        "buy_amount": 927197013.24,
+        "sell_amount": 946445101.78,
+        "tags": [],
+        "reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券"
+      },
+      {
+        "code": "920092",
+        "name": "汉鑫科技",
+        "pct_chg": -6.1706,
+        "net_buy": -21825780.02,
+        "buy_amount": 30373863.01,
+        "sell_amount": 52199643.03,
+        "tags": [
+          "机构"
+        ],
+        "reason": "当日换手率达到20%的前5只股票"
+      },
+      {
+        "code": "688651",
+        "name": "盛邦安全",
+        "pct_chg": -4.6512,
+        "net_buy": -24220994.4,
+        "buy_amount": 43595449.63,
+        "sell_amount": 67816444.03,
+        "tags": [
+          "机构"
+        ],
+        "reason": "有价格涨跌幅限制的日换手率达到30%的前五只证券"
+      },
+      {
+        "code": "000978",
+        "name": "桂林旅游",
+        "pct_chg": -2.1419,
+        "net_buy": -28568569.6,
+        "buy_amount": 90846943.62,
+        "sell_amount": 119415513.22,
+        "tags": [
+          "机构"
+        ],
+        "reason": "日振幅值达到15%的前5只证券"
+      },
+      {
+        "code": "002786",
+        "name": "银宝山新",
+        "pct_chg": -10.0127,
+        "net_buy": -33221864.47,
+        "buy_amount": 43347552.0,
+        "sell_amount": 76569416.47,
+        "tags": [
+          "机构"
+        ],
+        "reason": "日跌幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "002197",
+        "name": "证通电子",
+        "pct_chg": -9.9531,
+        "net_buy": -34933889.53,
+        "buy_amount": 241250355.48,
+        "sell_amount": 276184245.01,
+        "tags": [
+          "机构"
+        ],
+        "reason": "日振幅值达到15%的前5只证券 · 日跌幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "600571",
+        "name": "信雅达",
+        "pct_chg": -2.5126,
+        "net_buy": -60889794.05,
+        "buy_amount": 107876906.83,
+        "sell_amount": 168766700.88,
+        "tags": [],
+        "reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券"
+      },
+      {
+        "code": "000530",
+        "name": "冰山冷热",
+        "pct_chg": 6.5943,
+        "net_buy": -65001609.3200001,
+        "buy_amount": 473965685.51,
+        "sell_amount": 538967294.83,
+        "tags": [
+          "机构"
+        ],
+        "reason": "日换手率达到20%的前5只证券"
+      },
+      {
+        "code": "000656",
+        "name": "金科股份",
+        "pct_chg": -10.3448,
+        "net_buy": -103041726.43,
+        "buy_amount": 104626882.14,
+        "sell_amount": 207668608.57,
+        "tags": [],
+        "reason": "日跌幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "600127",
+        "name": "金健米业",
+        "pct_chg": 0.5225,
+        "net_buy": -122247793.69,
+        "buy_amount": 219561726.32,
+        "sell_amount": 341809520.01,
+        "tags": [],
+        "reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券"
+      },
+      {
+        "code": "300766",
+        "name": "每日互动",
+        "pct_chg": 4.868,
+        "net_buy": -130457744.76,
+        "buy_amount": 266649488.34,
+        "sell_amount": 397107233.1,
+        "tags": [
+          "机构"
+        ],
+        "reason": "日换手率达到30%的前5只证券"
+      }
+    ],
+    "three_day_stocks_lhb": [
+      {
+        "code": "002432",
+        "name": "九安医疗",
+        "pct_chg": 9.9982,
+        "net_buy": 207792778.89,
+        "buy_amount": 494364242.47,
+        "sell_amount": 286571463.58,
+        "tags": [
+          "机构"
+        ],
+        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "000409",
+        "name": "云鼎科技",
+        "pct_chg": 9.9802,
+        "net_buy": 148770414.15,
+        "buy_amount": 332220348.25,
+        "sell_amount": 183449934.1,
+        "tags": [],
+        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "600126",
+        "name": "杭钢股份",
+        "pct_chg": 9.9662,
+        "net_buy": 88104253.44,
+        "buy_amount": 168536893.12,
+        "sell_amount": 80432639.68,
+        "tags": [],
+        "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "603370",
+        "name": "华新精科",
+        "pct_chg": 9.9901,
+        "net_buy": 65754987.25,
+        "buy_amount": 165084113.0,
+        "sell_amount": 99329125.75,
+        "tags": [],
+        "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "003039",
+        "name": "顺控发展",
+        "pct_chg": 10.0083,
+        "net_buy": 39431764.41,
+        "buy_amount": 144670010.56,
+        "sell_amount": 105238246.15,
+        "tags": [
+          "机构"
+        ],
+        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "600719",
+        "name": "大连热电",
+        "pct_chg": 10.0649,
+        "net_buy": 28086001.24,
+        "buy_amount": 39483837.24,
+        "sell_amount": 11397836.0,
+        "tags": [
+          "机构"
+        ],
+        "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "002623",
+        "name": "亚玛顿",
+        "pct_chg": 8.0629,
+        "net_buy": 13133680.86,
+        "buy_amount": 233755277.49,
+        "sell_amount": 220621596.63,
+        "tags": [
+          "机构"
+        ],
+        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "001230",
+        "name": "劲旅环境",
+        "pct_chg": 9.9729,
+        "net_buy": 12717874.14,
+        "buy_amount": 58929123.65,
+        "sell_amount": 46211249.51,
+        "tags": [
+          "机构"
+        ],
+        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "600818",
+        "name": "ST中路",
+        "pct_chg": 10.0145,
+        "net_buy": 8209077.26,
+        "buy_amount": 26125021.0,
+        "sell_amount": 17915943.74,
+        "tags": [],
+        "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "300338",
+        "name": "*ST开元",
+        "pct_chg": 8.3333,
+        "net_buy": 1906890.54,
+        "buy_amount": 14980742.0,
+        "sell_amount": 13073851.46,
+        "tags": [],
+        "reason": "连续三个交易日内，涨幅偏离值累计达到30%的证券"
+      },
+      {
+        "code": "000818",
+        "name": "航锦科技",
+        "pct_chg": 9.9806,
+        "net_buy": -969352.359999999,
+        "buy_amount": 111615268.4,
+        "sell_amount": 112584620.76,
+        "tags": [
+          "机构"
+        ],
+        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "600180",
+        "name": "*ST瑞茂",
+        "pct_chg": -9.6774,
+        "net_buy": -1197688.0,
+        "buy_amount": 1067695.0,
+        "sell_amount": 2265383.0,
+        "tags": [],
+        "reason": "非S证券连续三个交易日内收盘价格跌幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "000838",
+        "name": "*ST发展",
+        "pct_chg": -10.1124,
+        "net_buy": -6897793.0,
+        "buy_amount": 5521681.0,
+        "sell_amount": 12419474.0,
+        "tags": [],
+        "reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "301287",
+        "name": "康力源",
+        "pct_chg": 20.0,
+        "net_buy": -10270649.69,
+        "buy_amount": 132025099.35,
+        "sell_amount": 142295749.04,
+        "tags": [
+          "机构"
+        ],
+        "reason": "连续三个交易日内，涨幅偏离值累计达到30%的证券"
+      },
+      {
+        "code": "605011",
+        "name": "杭州热电",
+        "pct_chg": 10.0251,
+        "net_buy": -11577117.43,
+        "buy_amount": 92277924.32,
+        "sell_amount": 103855041.75,
+        "tags": [],
+        "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "600356",
+        "name": "恒丰纸业",
+        "pct_chg": 5.9738,
+        "net_buy": -12064601.95,
+        "buy_amount": 171638835.54,
+        "sell_amount": 183703437.49,
+        "tags": [],
+        "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "002630",
+        "name": "*ST华西",
+        "pct_chg": -10.2941,
+        "net_buy": -12793707.88,
+        "buy_amount": 8330179.12,
+        "sell_amount": 21123887.0,
+        "tags": [],
+        "reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "600396",
+        "name": "华电辽能",
+        "pct_chg": 9.9891,
+        "net_buy": -44250475.35,
+        "buy_amount": 374267028.67,
+        "sell_amount": 418517504.02,
+        "tags": [],
+        "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "001255",
+        "name": "博菲电气",
+        "pct_chg": -8.8496,
+        "net_buy": -82776435.4,
+        "buy_amount": 63813038.68,
+        "sell_amount": 146589474.08,
+        "tags": [],
+        "reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "603890",
+        "name": "春秋电子",
+        "pct_chg": 6.7568,
+        "net_buy": -93210284.99,
+        "buy_amount": 224944458.5,
+        "sell_amount": 318154743.49,
+        "tags": [],
+        "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券"
+      }
+    ],
+    "lhb_summary": {
+      "total_stocks": 64,
+      "total_lhb": 75,
+      "total_net_buy": 904698138.1399995,
+      "institution_count": 35,
+      "top3": [
+        "神州信息",
+        "九安医疗",
+        "精锻科技"
+      ],
+      "today": {
+        "total_stocks": 48,
+        "total_net_buy": 643008792.25
+      },
+      "three_day": {
+        "total_stocks": 20,
+        "total_net_buy": 337899616.1299999
+      },
+      "all_stocks_count": 64
+    },
+    "sector_flow": {
+      "inflow": [
+        {
+          "sector": "半导体",
+          "main_net": 4197000000.0,
+          "main_net_3d": 2416000000.0,
+          "main_net_5d": 6397000000.0,
+          "main_net_10d": 0,
+          "pct_chg": 0.66,
+          "leader": "电科芯片",
+          "leader_pct": 10.01,
+          "signal": "加速流入"
+        },
+        {
+          "sector": "汽车零部件",
+          "main_net": 2253000000.0,
+          "main_net_3d": -1216000000.0,
+          "main_net_5d": 1489000000.0,
+          "main_net_10d": -2279000000.0,
+          "pct_chg": 0.84,
+          "leader": "纳百川",
+          "leader_pct": 14.56,
+          "signal": "持续流入"
+        },
+        {
+          "sector": "自动化设备",
+          "main_net": 1471000000.0,
+          "main_net_3d": -724000000.0,
+          "main_net_5d": 1424000000.0,
+          "main_net_10d": 0,
+          "pct_chg": 1.69,
+          "leader": "华昌达",
+          "leader_pct": 20.06,
+          "signal": "持续流入"
+        },
+        {
+          "sector": "消费电子",
+          "main_net": 813000000.0000001,
+          "main_net_3d": -1426000000.0,
+          "main_net_5d": 1391000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -0.34,
+          "leader": "海能实业",
+          "leader_pct": 5.25,
+          "signal": "加速流入"
+        },
+        {
+          "sector": "塑料制品",
+          "main_net": 613000000.0,
+          "main_net_3d": -290000000.0,
+          "main_net_5d": 483000000.0,
+          "main_net_10d": 0,
+          "pct_chg": 0.33,
+          "leader": "福莱新材",
+          "leader_pct": 10.0,
+          "signal": "持续流入"
+        },
+        {
+          "sector": "白色家电",
+          "main_net": 469000000.00000006,
+          "main_net_3d": -466000000.0,
+          "main_net_5d": 94000000.0,
+          "main_net_10d": -835000000.0,
+          "pct_chg": -0.07,
+          "leader": "春兰股份",
+          "leader_pct": 9.9,
+          "signal": "持续流入"
+        }
+      ],
+      "outflow": [
+        {
+          "sector": "IT服务",
+          "main_net": -2389000000.0,
+          "main_net_3d": -1791000000.0,
+          "main_net_5d": 2922000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -2.17,
+          "leader": "华是科技",
+          "leader_pct": 4.17,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "保险",
+          "main_net": -1453000000.0,
+          "main_net_3d": 157000000.0,
+          "main_net_5d": 483000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -2.12,
+          "leader": "新华保险",
+          "leader_pct": -0.61,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "零售",
+          "main_net": -1415000000.0,
+          "main_net_3d": 1694000000.0000002,
+          "main_net_5d": 796000000.0,
+          "main_net_10d": -1379000000.0,
+          "pct_chg": -1.4,
+          "leader": "ST文峰",
+          "leader_pct": 5.56,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "软件开发",
+          "main_net": -1377000000.0,
+          "main_net_3d": -45000000.0,
+          "main_net_5d": 2390000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -1.78,
+          "leader": "信息发展",
+          "leader_pct": 11.22,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "化学制药",
+          "main_net": -1259000000.0,
+          "main_net_3d": 834000000.0,
+          "main_net_5d": 1986000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -1.13,
+          "leader": "泰恩康",
+          "leader_pct": 2.96,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "电力",
+          "main_net": -1173000000.0,
+          "main_net_3d": -38000000.0,
+          "main_net_5d": -507000000.0,
+          "main_net_10d": -694000000.0,
+          "pct_chg": -0.82,
+          "leader": "大连热电",
+          "leader_pct": 10.03,
+          "signal": "持续流出"
+        }
+      ],
+      "all": [
+        {
+          "sector": "半导体",
+          "main_net": 4197000000.0,
+          "main_net_3d": 2416000000.0,
+          "main_net_5d": 6397000000.0,
+          "main_net_10d": 0,
+          "pct_chg": 0.66,
+          "leader": "电科芯片",
+          "leader_pct": 10.01,
+          "signal": "加速流入"
+        },
+        {
+          "sector": "汽车零部件",
+          "main_net": 2253000000.0,
+          "main_net_3d": -1216000000.0,
+          "main_net_5d": 1489000000.0,
+          "main_net_10d": -2279000000.0,
+          "pct_chg": 0.84,
+          "leader": "纳百川",
+          "leader_pct": 14.56,
+          "signal": "持续流入"
+        },
+        {
+          "sector": "自动化设备",
+          "main_net": 1471000000.0,
+          "main_net_3d": -724000000.0,
+          "main_net_5d": 1424000000.0,
+          "main_net_10d": 0,
+          "pct_chg": 1.69,
+          "leader": "华昌达",
+          "leader_pct": 20.06,
+          "signal": "持续流入"
+        },
+        {
+          "sector": "消费电子",
+          "main_net": 813000000.0000001,
+          "main_net_3d": -1426000000.0,
+          "main_net_5d": 1391000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -0.34,
+          "leader": "海能实业",
+          "leader_pct": 5.25,
+          "signal": "加速流入"
+        },
+        {
+          "sector": "塑料制品",
+          "main_net": 613000000.0,
+          "main_net_3d": -290000000.0,
+          "main_net_5d": 483000000.0,
+          "main_net_10d": 0,
+          "pct_chg": 0.33,
+          "leader": "福莱新材",
+          "leader_pct": 10.0,
+          "signal": "持续流入"
+        },
+        {
+          "sector": "白色家电",
+          "main_net": 469000000.00000006,
+          "main_net_3d": -466000000.0,
+          "main_net_5d": 94000000.0,
+          "main_net_10d": -835000000.0,
+          "pct_chg": -0.07,
+          "leader": "春兰股份",
+          "leader_pct": 9.9,
+          "signal": "持续流入"
+        },
+        {
+          "sector": "通用设备",
+          "main_net": 318000000.0,
+          "main_net_3d": -1106000000.0,
+          "main_net_5d": 1882000000.0,
+          "main_net_10d": 0,
+          "pct_chg": 0.1,
+          "leader": "钶锐锶",
+          "leader_pct": 10.44,
+          "signal": "加速流入"
+        },
+        {
+          "sector": "电机",
+          "main_net": 302000000.0,
+          "main_net_3d": -100000000.0,
+          "main_net_5d": 272000000.0,
+          "main_net_10d": -395000000.0,
+          "pct_chg": 3.23,
+          "leader": "华阳智能",
+          "leader_pct": 20.01,
+          "signal": "持续流入"
+        },
+        {
+          "sector": "煤炭开采加工",
+          "main_net": 250999999.99999997,
+          "main_net_3d": -474000000.0,
+          "main_net_5d": 627000000.0,
+          "main_net_10d": 784000000.0,
+          "pct_chg": 1.08,
+          "leader": "大有能源",
+          "leader_pct": 8.7,
+          "signal": "加速流入"
+        },
+        {
+          "sector": "电池",
+          "main_net": 246000000.0,
+          "main_net_3d": 758000000.0,
+          "main_net_5d": -853999999.9999999,
+          "main_net_10d": 0,
+          "pct_chg": 1.3,
+          "leader": "尚水智能",
+          "leader_pct": 20.0,
+          "signal": "由流出转流入"
+        },
+        {
+          "sector": "电子化学品",
+          "main_net": 135000000.0,
+          "main_net_3d": 179000000.0,
+          "main_net_5d": 220000000.00000003,
+          "main_net_10d": 0,
+          "pct_chg": 0.19,
+          "leader": "菲沃泰",
+          "leader_pct": 3.66,
+          "signal": "加速流入"
+        },
+        {
+          "sector": "金属新材料",
+          "main_net": 92000000.0,
+          "main_net_3d": -16000000.0,
+          "main_net_5d": 455000000.0,
+          "main_net_10d": 118000000.0,
+          "pct_chg": 0.18,
+          "leader": "正海磁材",
+          "leader_pct": 5.86,
+          "signal": "加速流入"
+        },
+        {
+          "sector": "物流",
+          "main_net": 66000000.0,
+          "main_net_3d": 34000000.0,
+          "main_net_5d": 71000000.0,
+          "main_net_10d": 215000000.0,
+          "pct_chg": -0.73,
+          "leader": "嘉友国际",
+          "leader_pct": 3.16,
+          "signal": "加速流入"
+        },
+        {
+          "sector": "公路铁路运输",
+          "main_net": 65000000.0,
+          "main_net_3d": 231000000.0,
+          "main_net_5d": -112000000.00000001,
+          "main_net_10d": -67000000.00000001,
+          "pct_chg": 0.3,
+          "leader": "四川成渝",
+          "leader_pct": 3.57,
+          "signal": "由流出转流入"
+        },
+        {
+          "sector": "轨交设备",
+          "main_net": 59000000.0,
+          "main_net_3d": -18000000.0,
+          "main_net_5d": 130000000.0,
+          "main_net_10d": -53000000.0,
+          "pct_chg": -0.87,
+          "leader": "时代电气",
+          "leader_pct": 2.08,
+          "signal": "加速流入"
+        },
+        {
+          "sector": "轨交设备",
+          "main_net": 59000000.0,
+          "main_net_3d": -18000000.0,
+          "main_net_5d": 130000000.0,
+          "main_net_10d": -53000000.0,
+          "pct_chg": -0.78,
+          "leader": "时代电气",
+          "leader_pct": 2.08,
+          "signal": "加速流入"
+        },
+        {
+          "sector": "轨交设备",
+          "main_net": 56999999.99999999,
+          "main_net_3d": -18000000.0,
+          "main_net_5d": 130000000.0,
+          "main_net_10d": -53000000.0,
+          "pct_chg": -0.78,
+          "leader": "时代电气",
+          "leader_pct": 2.08,
+          "signal": "加速流入"
+        },
+        {
+          "sector": "轨交设备",
+          "main_net": 56999999.99999999,
+          "main_net_3d": -18000000.0,
+          "main_net_5d": 130000000.0,
+          "main_net_10d": -53000000.0,
+          "pct_chg": -0.87,
+          "leader": "时代电气",
+          "leader_pct": 2.08,
+          "signal": "加速流入"
+        },
+        {
+          "sector": "汽车服务及其他",
+          "main_net": 47000000.0,
+          "main_net_3d": 254999999.99999997,
+          "main_net_5d": 229000000.0,
+          "main_net_10d": -152000000.0,
+          "pct_chg": 0.39,
+          "leader": "春风动力",
+          "leader_pct": 7.39,
+          "signal": "加速流入"
+        },
+        {
+          "sector": "燃气",
+          "main_net": 4000000.0,
+          "main_net_3d": -3000000.0,
+          "main_net_5d": 81000000.0,
+          "main_net_10d": -31000000.0,
+          "pct_chg": 2.56,
+          "leader": "德龙汇能",
+          "leader_pct": 10.02,
+          "signal": "加速流入"
+        },
+        {
+          "sector": "专用设备",
+          "main_net": 4000000.0,
+          "main_net_3d": -197000000.0,
+          "main_net_5d": 825000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -0.04,
+          "leader": "华研精机",
+          "leader_pct": 10.31,
+          "signal": "加速流入"
+        },
+        {
+          "sector": "贸易",
+          "main_net": -12000000.0,
+          "main_net_3d": 46000000.0,
+          "main_net_5d": 56999999.99999999,
+          "main_net_10d": -50000000.0,
+          "pct_chg": -0.71,
+          "leader": "苏美达",
+          "leader_pct": 2.3,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "橡胶制品",
+          "main_net": -15000000.0,
+          "main_net_3d": 8000000.0,
+          "main_net_5d": 27000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -0.66,
+          "leader": "确成股份",
+          "leader_pct": 0.85,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "非金属材料",
+          "main_net": -16000000.0,
+          "main_net_3d": -59000000.0,
+          "main_net_5d": 95000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -0.14,
+          "leader": "三祥新材",
+          "leader_pct": 2.44,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "环保设备",
+          "main_net": -18000000.0,
+          "main_net_3d": -68000000.0,
+          "main_net_5d": 63000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -0.79,
+          "leader": "法尔胜",
+          "leader_pct": 5.1,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "医药商业",
+          "main_net": -22000000.0,
+          "main_net_3d": 204999999.99999997,
+          "main_net_5d": 227000000.0,
+          "main_net_10d": -154000000.0,
+          "pct_chg": -0.73,
+          "leader": "一心堂",
+          "leader_pct": 3.34,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "油气开采及服务",
+          "main_net": -24000000.0,
+          "main_net_3d": -184000000.0,
+          "main_net_5d": 5000000.0,
+          "main_net_10d": -115999999.99999999,
+          "pct_chg": -0.21,
+          "leader": "新天然气",
+          "leader_pct": 3.25,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "厨卫电器",
+          "main_net": -28999999.999999996,
+          "main_net_3d": 19000000.0,
+          "main_net_5d": 17000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -1.51,
+          "leader": "老板电器",
+          "leader_pct": 0.25,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "石油加工贸易",
+          "main_net": -32000000.0,
+          "main_net_3d": -755000000.0,
+          "main_net_5d": 256000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -0.59,
+          "leader": "统一股份",
+          "leader_pct": 4.59,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "生物制品",
+          "main_net": -37000000.0,
+          "main_net_3d": 268000000.00000003,
+          "main_net_5d": 349000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -0.41,
+          "leader": "禾元生物",
+          "leader_pct": 4.26,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "机场航运",
+          "main_net": -45000000.0,
+          "main_net_3d": 189000000.0,
+          "main_net_5d": 208000000.0,
+          "main_net_10d": -61000000.0,
+          "pct_chg": -0.54,
+          "leader": "春秋航空",
+          "leader_pct": 1.04,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "中药",
+          "main_net": -53000000.0,
+          "main_net_3d": 523000000.00000006,
+          "main_net_5d": 616000000.0,
+          "main_net_10d": -559000000.0,
+          "pct_chg": -0.61,
+          "leader": "昆药集团",
+          "leader_pct": 2.94,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "小金属",
+          "main_net": -59000000.0,
+          "main_net_3d": 977999999.9999999,
+          "main_net_5d": 1505000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -0.2,
+          "leader": "中国铀业",
+          "leader_pct": 4.0,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "文化传媒",
+          "main_net": -61000000.0,
+          "main_net_3d": 237000000.0,
+          "main_net_5d": 1560000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -0.66,
+          "leader": "凡拓数创",
+          "leader_pct": 4.14,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "贵金属",
+          "main_net": -65000000.0,
+          "main_net_3d": 450000000.0,
+          "main_net_5d": 2711000000.0,
+          "main_net_10d": -434000000.0,
+          "pct_chg": 0.17,
+          "leader": "湖南黄金",
+          "leader_pct": 1.96,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "教育",
+          "main_net": -68000000.0,
+          "main_net_3d": 10000000.0,
+          "main_net_5d": 143000000.0,
+          "main_net_10d": -106000000.0,
+          "pct_chg": -1.26,
+          "leader": "行动教育",
+          "leader_pct": 2.73,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "化学纤维",
+          "main_net": -74000000.0,
+          "main_net_3d": -109000000.00000001,
+          "main_net_5d": 315000000.0,
+          "main_net_10d": -38000000.0,
+          "pct_chg": -0.3,
+          "leader": "神马股份",
+          "leader_pct": 2.21,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "纺织制造",
+          "main_net": -89000000.0,
+          "main_net_3d": -46000000.0,
+          "main_net_5d": 2000000.0,
+          "main_net_10d": -269000000.0,
+          "pct_chg": -0.66,
+          "leader": "兴业科技",
+          "leader_pct": 10.01,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "钢铁",
+          "main_net": -91000000.0,
+          "main_net_3d": -91000000.0,
+          "main_net_5d": 482000000.0,
+          "main_net_10d": 395000000.0,
+          "pct_chg": -0.75,
+          "leader": "沙钢股份",
+          "leader_pct": 5.86,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "家居用品",
+          "main_net": -100000000.0,
+          "main_net_3d": 252000000.0,
+          "main_net_5d": 158000000.0,
+          "main_net_10d": -405000000.0,
+          "pct_chg": -0.86,
+          "leader": "*ST华鹏",
+          "leader_pct": 6.16,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "环境治理",
+          "main_net": -112000000.00000001,
+          "main_net_3d": 18000000.0,
+          "main_net_5d": 429000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -0.73,
+          "leader": "上海洗霸",
+          "leader_pct": 10.01,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "包装印刷",
+          "main_net": -114999999.99999999,
+          "main_net_3d": -92000000.0,
+          "main_net_5d": 74000000.0,
+          "main_net_10d": -215000000.0,
+          "pct_chg": -1.0,
+          "leader": "永新股份",
+          "leader_pct": 1.95,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "美容护理",
+          "main_net": -126000000.0,
+          "main_net_3d": 453000000.0,
+          "main_net_5d": 394000000.0,
+          "main_net_10d": -273000000.0,
+          "pct_chg": -1.07,
+          "leader": "百亚股份",
+          "leader_pct": 5.56,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "能源金属",
+          "main_net": -136000000.0,
+          "main_net_3d": 693000000.0,
+          "main_net_5d": 539000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -0.69,
+          "leader": "博迁新材",
+          "leader_pct": 0.86,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "风电设备",
+          "main_net": -150000000.0,
+          "main_net_3d": -46000000.0,
+          "main_net_5d": 511000000.00000006,
+          "main_net_10d": 0,
+          "pct_chg": -0.8,
+          "leader": "锡华科技",
+          "leader_pct": 0.9,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "其他社会服务",
+          "main_net": -161000000.0,
+          "main_net_3d": -135000000.0,
+          "main_net_5d": 104000000.0,
+          "main_net_10d": -81000000.0,
+          "pct_chg": -0.94,
+          "leader": "天溯计量",
+          "leader_pct": 7.44,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "互联网电商",
+          "main_net": -170000000.0,
+          "main_net_3d": 309000000.0,
+          "main_net_5d": 286000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -0.97,
+          "leader": "星徽股份",
+          "leader_pct": 5.41,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "农化制品",
+          "main_net": -171000000.0,
+          "main_net_3d": 76000000.0,
+          "main_net_5d": 900000000.0,
+          "main_net_10d": -142000000.0,
+          "pct_chg": -0.79,
+          "leader": "宏达股份",
+          "leader_pct": 4.83,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "服装家纺",
+          "main_net": -185000000.0,
+          "main_net_3d": 150000000.0,
+          "main_net_5d": 309000000.0,
+          "main_net_10d": -371000000.0,
+          "pct_chg": -1.16,
+          "leader": "天创股份",
+          "leader_pct": 4.55,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "小家电",
+          "main_net": -208000000.0,
+          "main_net_3d": 405000000.0,
+          "main_net_5d": -1000000.0,
+          "main_net_10d": 125000000.0,
+          "pct_chg": -0.53,
+          "leader": "德昌股份",
+          "leader_pct": 10.03,
+          "signal": "持续流出"
+        },
+        {
+          "sector": "其他电子",
+          "main_net": -215000000.0,
+          "main_net_3d": 605000000.0,
+          "main_net_5d": 468000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -0.81,
+          "leader": "润欣科技",
+          "leader_pct": 3.01,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "医疗器械",
+          "main_net": -239000000.0,
+          "main_net_3d": 769000000.0,
+          "main_net_5d": 646000000.0,
+          "main_net_10d": -692000000.0,
+          "pct_chg": -0.58,
+          "leader": "五洲医疗",
+          "leader_pct": 7.49,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "多元金融",
+          "main_net": -252000000.0,
+          "main_net_3d": 200000000.0,
+          "main_net_5d": 181000000.0,
+          "main_net_10d": -212000000.0,
+          "pct_chg": -0.99,
+          "leader": "江苏金租",
+          "leader_pct": 1.88,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "黑色家电",
+          "main_net": -286000000.0,
+          "main_net_3d": 712000000.0,
+          "main_net_5d": 118000000.0,
+          "main_net_10d": -652000000.0,
+          "pct_chg": -1.36,
+          "leader": "海信视像",
+          "leader_pct": 1.13,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "工程机械",
+          "main_net": -292000000.0,
+          "main_net_3d": -242000000.0,
+          "main_net_5d": -75000000.0,
+          "main_net_10d": -330000000.0,
+          "pct_chg": -0.28,
+          "leader": "海伦哲",
+          "leader_pct": 3.47,
+          "signal": "持续流出"
+        },
+        {
+          "sector": "影视院线",
+          "main_net": -299000000.0,
+          "main_net_3d": 62000000.0,
+          "main_net_5d": 339000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -2.13,
+          "leader": "横店影视",
+          "leader_pct": 2.98,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "综合",
+          "main_net": -336000000.0,
+          "main_net_3d": 25000000.0,
+          "main_net_5d": 43000000.0,
+          "main_net_10d": -307000000.0,
+          "pct_chg": -0.85,
+          "leader": "毅昌科技",
+          "leader_pct": 3.05,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "造纸",
+          "main_net": -343000000.0,
+          "main_net_3d": 186000000.0,
+          "main_net_5d": 23000000.0,
+          "main_net_10d": -543000000.0,
+          "pct_chg": -1.65,
+          "leader": "林平发展",
+          "leader_pct": 0.67,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "饮料制造",
+          "main_net": -344000000.0,
+          "main_net_3d": 585000000.0,
+          "main_net_5d": -15000000.0,
+          "main_net_10d": -160000000.0,
+          "pct_chg": -2.64,
+          "leader": "珠江啤酒",
+          "leader_pct": 0.78,
+          "signal": "持续流出"
+        },
+        {
+          "sector": "军工电子",
+          "main_net": -345000000.0,
+          "main_net_3d": -225999999.99999997,
+          "main_net_5d": 1011000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -1.51,
+          "leader": "国睿科技",
+          "leader_pct": 4.42,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "港口航运",
+          "main_net": -349000000.0,
+          "main_net_3d": -509000000.0,
+          "main_net_5d": 346000000.0,
+          "main_net_10d": 301000000.0,
+          "pct_chg": 0.17,
+          "leader": "招商港口",
+          "leader_pct": 3.73,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "食品加工制造",
+          "main_net": -403000000.0,
+          "main_net_3d": 562000000.0,
+          "main_net_5d": 26000000.0,
+          "main_net_10d": -430000000.0,
+          "pct_chg": -1.8,
+          "leader": "立高食品",
+          "leader_pct": 2.04,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "汽车整车",
+          "main_net": -444000000.00000006,
+          "main_net_3d": 202000000.0,
+          "main_net_5d": 143000000.0,
+          "main_net_10d": -198000000.0,
+          "pct_chg": 1.12,
+          "leader": "汉马科技",
+          "leader_pct": 10.11,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "建筑装饰",
+          "main_net": -467000000.0,
+          "main_net_3d": -102000000.0,
+          "main_net_5d": 745000000.0,
+          "main_net_10d": -149000000.0,
+          "pct_chg": -0.9,
+          "leader": "镇海股份",
+          "leader_pct": 10.02,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "化学原料",
+          "main_net": -467000000.0,
+          "main_net_3d": -24000000.0,
+          "main_net_5d": 436000000.00000006,
+          "main_net_10d": 0,
+          "pct_chg": -1.05,
+          "leader": "苏盐井神",
+          "leader_pct": 0.87,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "种植业与林业",
+          "main_net": -480999999.99999994,
+          "main_net_3d": 200000000.0,
+          "main_net_5d": 111000000.00000001,
+          "main_net_10d": -572000000.0,
+          "pct_chg": -2.04,
+          "leader": "*ST景谷",
+          "leader_pct": 1.52,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "白酒",
+          "main_net": -521000000.0,
+          "main_net_3d": 755000000.0,
+          "main_net_5d": -1078000000.0,
+          "main_net_10d": 459999999.99999994,
+          "pct_chg": -2.26,
+          "leader": "洋河股份",
+          "leader_pct": 0.78,
+          "signal": "加速流出"
+        },
+        {
+          "sector": "军工装备",
+          "main_net": -529000000.0,
+          "main_net_3d": -571000000.0,
+          "main_net_5d": 2214000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -0.85,
+          "leader": "洪都航空",
+          "leader_pct": 3.12,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "养殖业",
+          "main_net": -540000000.0,
+          "main_net_3d": 530000000.0,
+          "main_net_5d": 683000000.0,
+          "main_net_10d": -680000000.0,
+          "pct_chg": -2.42,
+          "leader": "生物股份",
+          "leader_pct": 2.33,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "元件",
+          "main_net": -572000000.0,
+          "main_net_3d": -698000000.0,
+          "main_net_5d": -386000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -0.67,
+          "leader": "泰晶科技",
+          "leader_pct": 3.56,
+          "signal": "持续流出"
+        },
+        {
+          "sector": "化学制品",
+          "main_net": -590000000.0,
+          "main_net_3d": -21000000.0,
+          "main_net_5d": 1703000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -0.86,
+          "leader": "博苑新材",
+          "leader_pct": 5.6,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "光学光电子",
+          "main_net": -605000000.0,
+          "main_net_3d": -957000000.0,
+          "main_net_5d": 1773999999.9999998,
+          "main_net_10d": 0,
+          "pct_chg": -0.74,
+          "leader": "天禄科技",
+          "leader_pct": 6.99,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "银行",
+          "main_net": -620000000.0,
+          "main_net_3d": 616000000.0,
+          "main_net_5d": -3624000000.0,
+          "main_net_10d": -248000000.0,
+          "pct_chg": 0.23,
+          "leader": "浦发银行",
+          "leader_pct": 1.97,
+          "signal": "加速流出"
+        },
+        {
+          "sector": "光伏设备",
+          "main_net": -643000000.0,
+          "main_net_3d": -31000000.0,
+          "main_net_5d": 354000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -0.58,
+          "leader": "明冠新材",
+          "leader_pct": 12.71,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "工业金属",
+          "main_net": -705000000.0,
+          "main_net_3d": -113999999.99999999,
+          "main_net_5d": 2977000000.0,
+          "main_net_10d": -302000000.0,
+          "pct_chg": -0.23,
+          "leader": "永茂泰",
+          "leader_pct": 6.81,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "医疗服务",
+          "main_net": -708000000.0,
+          "main_net_3d": 285000000.0,
+          "main_net_5d": 1561000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -1.59,
+          "leader": "益诺思",
+          "leader_pct": 3.14,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "房地产",
+          "main_net": -721000000.0,
+          "main_net_3d": 868000000.0,
+          "main_net_5d": 763000000.0,
+          "main_net_10d": 185000000.0,
+          "pct_chg": -1.13,
+          "leader": "广宇集团",
+          "leader_pct": 10.04,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "旅游及酒店",
+          "main_net": -746000000.0,
+          "main_net_3d": 583000000.0,
+          "main_net_5d": 254000000.0,
+          "main_net_10d": -127000000.0,
+          "pct_chg": -3.57,
+          "leader": "首旅酒店",
+          "leader_pct": -0.07,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "通信设备",
+          "main_net": -755000000.0,
+          "main_net_3d": 78000000.0,
+          "main_net_5d": 616000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -1.26,
+          "leader": "移远通信",
+          "leader_pct": 3.94,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "游戏",
+          "main_net": -791000000.0,
+          "main_net_3d": 331000000.0,
+          "main_net_5d": 589000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -2.49,
+          "leader": "宝通科技",
+          "leader_pct": -0.06,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "建筑材料",
+          "main_net": -884000000.0,
+          "main_net_3d": 767000000.0,
+          "main_net_5d": 393000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -1.27,
+          "leader": "中旗新材",
+          "leader_pct": 10.0,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "计算机设备",
+          "main_net": -908000000.0,
+          "main_net_3d": -644000000.0,
+          "main_net_5d": 1267000000.0,
+          "main_net_10d": -1971000000.0,
+          "pct_chg": -1.67,
+          "leader": "力鼎光电",
+          "leader_pct": 2.88,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "电网设备",
+          "main_net": -934000000.0,
+          "main_net_3d": 363000000.0,
+          "main_net_5d": 219000000.0,
+          "main_net_10d": -1167000000.0,
+          "pct_chg": -1.34,
+          "leader": "杭州柯林",
+          "leader_pct": 4.8,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "农产品加工",
+          "main_net": -977000000.0,
+          "main_net_3d": 269000000.0,
+          "main_net_5d": 916000000.0,
+          "main_net_10d": -661000000.0,
+          "pct_chg": -2.21,
+          "leader": "中宠股份",
+          "leader_pct": 1.68,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "通信服务",
+          "main_net": -1031000000.0,
+          "main_net_3d": -916000000.0,
+          "main_net_5d": 4000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -1.73,
+          "leader": "铜牛信息",
+          "leader_pct": 6.33,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "证券",
+          "main_net": -1146000000.0,
+          "main_net_3d": 757000000.0,
+          "main_net_5d": 605000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -0.42,
+          "leader": "山西证券",
+          "leader_pct": 0.61,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "电力",
+          "main_net": -1173000000.0,
+          "main_net_3d": -38000000.0,
+          "main_net_5d": -507000000.0,
+          "main_net_10d": -694000000.0,
+          "pct_chg": -0.82,
+          "leader": "大连热电",
+          "leader_pct": 10.03,
+          "signal": "持续流出"
+        },
+        {
+          "sector": "化学制药",
+          "main_net": -1259000000.0,
+          "main_net_3d": 834000000.0,
+          "main_net_5d": 1986000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -1.13,
+          "leader": "泰恩康",
+          "leader_pct": 2.96,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "软件开发",
+          "main_net": -1377000000.0,
+          "main_net_3d": -45000000.0,
+          "main_net_5d": 2390000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -1.78,
+          "leader": "信息发展",
+          "leader_pct": 11.22,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "零售",
+          "main_net": -1415000000.0,
+          "main_net_3d": 1694000000.0000002,
+          "main_net_5d": 796000000.0,
+          "main_net_10d": -1379000000.0,
+          "pct_chg": -1.4,
+          "leader": "ST文峰",
+          "leader_pct": 5.56,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "保险",
+          "main_net": -1453000000.0,
+          "main_net_3d": 157000000.0,
+          "main_net_5d": 483000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -2.12,
+          "leader": "新华保险",
+          "leader_pct": -0.61,
+          "signal": "由流入转流出"
+        },
+        {
+          "sector": "IT服务",
+          "main_net": -2389000000.0,
+          "main_net_3d": -1791000000.0,
+          "main_net_5d": 2922000000.0,
+          "main_net_10d": 0,
+          "pct_chg": -2.17,
+          "leader": "华是科技",
+          "leader_pct": 4.17,
+          "signal": "由流入转流出"
+        }
+      ],
+      "rotation_signal": {
+        "in": [
+          "半导体",
+          "汽车零部件",
+          "自动化设备"
+        ],
+        "out": [
+          "零售",
+          "保险",
+          "IT服务"
+        ]
+      }
+    },
+    "_build_stage": "late",
+    "_build_time": "2026-12-15 13:37:28"
+  }
+}
